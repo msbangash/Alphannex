@@ -3,6 +3,12 @@ What if there was a mobile app with real-time capabilities that allows the user 
 ### YouTube demo link
 [![Watch the video](https://img.youtube.com/vi/q-wWA4fWeTg/default.jpg)](https://youtu.be/q-wWA4fWeTg)
 
+### Review our well document project! 
+https://github.com/mbangash1neiu/Alphannex/blob/master/pdfs/Alphannex.pdf
+
+### Review our previous iteration Guideology IO, its not as fancy as Alphannex, no search functionality!
+[![Watch the video](https://img.youtube.com/vi/Qa_xLrrTD_g/default.jpg)](https://youtu.be/Qa_xLrrTD_g)
+
 ### Environment
 - **Flutter** (Channel stable, 2.10.4, on Microsoft Windows [Version 10.0.22000.556], locale en-US)
 - **Android toolchain** - develop for Android devices (Android SDK version 31.0.0-rc2)
