@@ -3,7 +3,7 @@ What if there was a mobile app with real-time capabilities that allows the user 
 ### YouTube demo link
 [![Watch the video](https://img.youtube.com/vi/q-wWA4fWeTg/default.jpg)](https://youtu.be/q-wWA4fWeTg)
 
-### Review our well document project! 
+### Review our well documented project! 
 https://github.com/mbangash1neiu/Alphannex/blob/master/pdfs/Alphannex.pdf
 
 ### Review our previous iteration Guideology IO, its not as fancy as Alphannex, no search functionality!
@@ -39,7 +39,6 @@ C:\Users\YourUserName\Downloads\flutter_windows_2.10.3-stable\flutter\bin
 ```
 ### check for issues in platform dependencies
 ```
-flutter pub get
 flutter doctor
 ```
 ### to test the app we used an android device and scrcpy…. https://github.com/Genymobile/scrcpy
@@ -51,16 +50,24 @@ Linux: apt install scrcpy
 ### download source code directly or clone repo 
 ```
 git init
+```
+```
 git remote add origin https://github.com/mbangash1neiu/Alphannex.git
+```
+```
 git clone https://github.com/mbangash1neiu/Alphannex.git
 ```
 ### open source code directory with VS Code or terminal then
 ```
 flutter pub get
+```
+```
 flutter run
 ```
 ### record screen via scrcpy (.mp4 or .mkv)
 ```
 scrcpy --record file.mp4
+```
+```
 scrcpy -r file.mkv
 ```
