@@ -1,17 +1,16 @@
 # Alphannex
 What if there was a mobile app with real-time capabilities that allows the user to navigate the common information and resources of their university of choice? Introducing Alphannex! Our motivation to develop and architect this android application using Google technologies stemmed from our own experiences as student leaders and observing those around us. We found a repetitive issue in navigating higher education and believe this app can solve this issue. We currently boast some features such as a search functionality to find your university of choice, realtime cloud capabilities, a dynamic database, find a club and its team members, a club meeting times, zoom and linkdln integration, find a department and its faculty, and we are continuously working on creating a better user experience
-### https://www.alphannex.app/
+### YouTube demo link
 [![Watch the video](https://img.youtube.com/vi/q-wWA4fWeTg/default.jpg)](https://youtu.be/q-wWA4fWeTg)
 
-
-### environment
+### Environment
 - **Flutter** (Channel stable, 2.10.4, on Microsoft Windows [Version 10.0.22000.556], locale en-US)
 - **Android toolchain** - develop for Android devices (Android SDK version 31.0.0-rc2)
 - **Visual Studio** - develop for Windows (Visual Studio Build Tools 2019 16.11.11)
 - **Android Studio** (version 4.1)
 - **VS Code** (version 1.65.2)
 
-### directly importable packages in pubspec.yaml
+### Directly importable packages in pubspec.yaml
 ```
 google_fonts: ^2.3.1
 firebase_core:
